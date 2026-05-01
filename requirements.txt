@@ -1,0 +1,14 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+sqlalchemy==2.0.40
+psycopg[binary]==3.2.7
+pydantic==2.11.4
+pydantic-settings==2.9.1
+python-multipart==0.0.20
+pdfplumber==0.11.6
+pytesseract==0.3.13
+pdf2image==1.17.0
+Pillow==11.2.1
+torch==2.7.0
+transformers==4.51.3
+numpy==2.2.5
